@@ -1,4 +1,5 @@
 **Goal:** Retrieve a web page which lists which students are attending a certain event or workshop and their transportation needs.
+
 **Prerequisites:** Login as staff
 
 1. Select 'Workshops' or 'Events' page on the sidebar.
